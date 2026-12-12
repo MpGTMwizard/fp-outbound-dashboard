@@ -158,5 +158,15 @@
   "positive": 1,
   "bounced": 22,
   "unsubscribed": 0
+ },
+ {
+  "date": "2026-12-12",
+  "leads": 1863,
+  "reached": 1862,
+  "emails_sent": 3563,
+  "replies": 21,
+  "positive": 1,
+  "bounced": 22,
+  "unsubscribed": 10
  }
 ]

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T04:00:21Z",
+ "updated": "2026-12-12T06:26:59Z",
  "total": {
   "leads": 1863,
-  "reached": 1804,
-  "emails_sent": 3473,
-  "replies": 18,
+  "reached": 1862,
+  "emails_sent": 3563,
+  "replies": 21,
   "positive": 1,
   "bounced": 22,
-  "unsubscribed": 0
+  "unsubscribed": 10
  },
  "campaigns": [
   {
@@ -16,13 +16,13 @@
    "name": "Just Raised",
    "status": "live",
    "leads": 603,
-   "reached": 546,
-   "emails_sent": 1039,
-   "replies": 5,
+   "reached": 603,
+   "emails_sent": 1107,
+   "replies": 8,
    "positive": 0,
-   "not_interested": 3,
+   "not_interested": 4,
    "bounced": 4,
-   "unsubscribed": 0,
+   "unsubscribed": 2,
    "ab": []
   },
   {
@@ -46,13 +46,13 @@
    "name": "Just Raised B (ours)",
    "status": "live",
    "leads": 336,
-   "reached": 335,
-   "emails_sent": 605,
+   "reached": 336,
+   "emails_sent": 627,
    "replies": 2,
    "positive": 0,
    "not_interested": 0,
    "bounced": 8,
-   "unsubscribed": 0,
+   "unsubscribed": 3,
    "ab": []
   },
   {
@@ -67,7 +67,7 @@
    "positive": 0,
    "not_interested": 0,
    "bounced": 2,
-   "unsubscribed": 0,
+   "unsubscribed": 2,
    "ab": []
   },
   {
@@ -82,7 +82,7 @@
    "positive": 1,
    "not_interested": 0,
    "bounced": 1,
-   "unsubscribed": 0,
+   "unsubscribed": 2,
    "ab": []
   },
   {
@@ -112,7 +112,7 @@
    "positive": 0,
    "not_interested": 1,
    "bounced": 3,
-   "unsubscribed": 0,
+   "unsubscribed": 1,
    "ab": []
   },
   {
@@ -166,10 +166,10 @@
    "name": "Ready for more",
    "status": "live",
    "leads": 153,
-   "reached": 100,
-   "emails_sent": 210,
-   "replies": 15,
-   "positive": 13,
+   "reached": 134,
+   "emails_sent": 270,
+   "replies": 21,
+   "positive": 19,
    "not_interested": 2,
    "bounced": 1,
    "unsubscribed": 0,
@@ -226,12 +226,12 @@
    "name": "Extra work alongside the job",
    "status": "live",
    "leads": 219,
-   "reached": 101,
-   "emails_sent": 210,
-   "replies": 15,
-   "positive": 14,
+   "reached": 147,
+   "emails_sent": 270,
+   "replies": 23,
+   "positive": 22,
    "not_interested": 0,
-   "bounced": 3,
+   "bounced": 5,
    "unsubscribed": 0,
    "ab": []
   },
@@ -247,7 +247,7 @@
    "positive": 3,
    "not_interested": 1,
    "bounced": 0,
-   "unsubscribed": 0,
+   "unsubscribed": 1,
    "ab": []
   },
   {
@@ -256,11 +256,11 @@
    "name": "The autonomy seekers",
    "status": "live",
    "leads": 169,
-   "reached": 104,
-   "emails_sent": 210,
-   "replies": 17,
-   "positive": 15,
-   "not_interested": 2,
+   "reached": 128,
+   "emails_sent": 270,
+   "replies": 23,
+   "positive": 20,
+   "not_interested": 3,
    "bounced": 2,
    "unsubscribed": 0,
    "ab": []
