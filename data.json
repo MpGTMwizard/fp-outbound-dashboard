@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:24:21Z",
+ "updated": "2026-12-29T20:41:04Z",
  "total": {
   "leads": 1863,
   "reached": 1862,
@@ -227,10 +227,10 @@
    "status": "live",
    "leads": 219,
    "reached": 219,
-   "emails_sent": 526,
-   "replies": 42,
-   "positive": 38,
-   "not_interested": 1,
+   "emails_sent": 574,
+   "replies": 45,
+   "positive": 40,
+   "not_interested": 2,
    "bounced": 6,
    "unsubscribed": 0,
    "ab": []
